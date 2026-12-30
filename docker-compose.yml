@@ -1,6 +1,6 @@
 services:
   backup:
-    image:  ghcr.io/koopycat/docker-simplebackup:master@sha256:52be4f0aadbb82557198f132941b5d15a0fcd6845ab65d8d120684bfc2e466cf
+    image:  ghcr.io/koopycat/docker-simplebackup:master@sha256:ac9626dec2ed3b9b710c57491e9dc371f13a00e9f44eac8225b3700793edd4a6
     volumes:
       - "backup:/backups"
       - "config:/backup-script/config"
